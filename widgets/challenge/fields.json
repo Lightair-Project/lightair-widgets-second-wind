@@ -1,0 +1,125 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "PUSH-UPS PER SUB",
+  "group": "Challenge"
+ },
+ "counts": {
+  "type": "dropdown",
+  "label": "Counts",
+  "value": "sub",
+  "options": {
+   "sub": "Subs",
+   "follow": "Follows",
+   "paid": "Donations",
+   "cheer": "Cheers",
+   "redeem": "Redeems"
+  },
+  "group": "Challenge"
+ },
+ "per": {
+  "type": "number",
+  "label": "Reps per event",
+  "value": 5,
+  "min": 1,
+  "max": 100,
+  "group": "Challenge"
+ },
+ "unitWord": {
+  "type": "text",
+  "label": "Event plural word",
+  "value": "subs",
+  "group": "Labels"
+ },
+ "eachWord": {
+  "type": "text",
+  "label": "Each word",
+  "value": "each",
+  "group": "Labels"
+ },
+ "owedWord": {
+  "type": "text",
+  "label": "Owed word",
+  "value": "owed",
+  "group": "Labels"
+ },
+ "toGoWord": {
+  "type": "text",
+  "label": "To-go label",
+  "value": "TO GO",
+  "group": "Labels"
+ },
+ "doneWord": {
+  "type": "text",
+  "label": "Done label",
+  "value": "DONE",
+  "group": "Labels"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Challenge"
+ },
+ "doneSet": {
+  "type": "button",
+  "label": "+ Done (1 event's reps)",
+  "value": "",
+  "group": "Challenge"
+ },
+ "doneOne": {
+  "type": "button",
+  "label": "+1 done",
+  "value": "",
+  "group": "Challenge"
+ },
+ "undoDone": {
+  "type": "button",
+  "label": "−1 done",
+  "value": "",
+  "group": "Challenge"
+ },
+ "addEvent": {
+  "type": "button",
+  "label": "+1 event",
+  "value": "",
+  "group": "Challenge"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "value": "",
+  "group": "Challenge"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF1A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 85,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

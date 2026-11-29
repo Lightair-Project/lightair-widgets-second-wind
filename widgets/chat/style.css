@@ -1,0 +1,138 @@
+@font-face{font-family:'Barlow';src:url(fonts/barlow-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow';src:url(fonts/barlow-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700i-latin.woff) format('woff');font-weight:700;font-style:italic;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-800-latin.woff) format('woff');font-weight:800;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-800i-latin.woff) format('woff');font-weight:800;font-style:italic;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Second Wind: graphite plates, electric lime accent, slanted cuts, Barlow Condensed italic & Barlow. */
+:root {
+  --accent: #C6FF1A;
+  --ai: #1C1E21;
+  --plate: rgba(28, 30, 33, 0.94);
+  --plate2: #2A2D31;
+  --ink: #F4F6F0;
+  --fs: 1;
+  --n1: #C6FF1A;
+  --n2: #5BC0EB;
+  --n3: #FFD23F;
+  --n4: #FF9FB2;
+  --n5: #B8A4FF;
+}
+.sw {
+  font-family: 'Barlow', system-ui, sans-serif;
+  color: var(--ink);
+}
+.sw-cond {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 800;
+}
+.sw-num {
+  font-variant-numeric: tabular-nums;
+}
+.sw-ic {
+  display: block;
+  flex: none;
+}
+.ell {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sw-cond.ell {
+  padding-right: 6px;
+}
+/* Ring transitions: 400ms ease-out idle updates, instant in reduce-motion */
+.sw-ring {
+  transition: stroke-dasharray 400ms ease-out, stroke-dashoffset 400ms ease-out, stroke 400ms ease-out;
+}
+.reduce-motion .sw-ring {
+  transition: none !important;
+}
+
+.list {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 6px 0;
+  overflow: hidden;
+}
+.cm {
+  background: var(--plate);
+  color: var(--ink);
+  padding: 10px 44px 12px 18px;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 22px) 100%, 0 100%);
+  font-size: calc(28px * var(--fs));
+  font-weight: 500;
+  line-height: 1.28;
+  overflow-wrap: anywhere;
+  flex: none;
+  transition: clip-path 350ms cubic-bezier(.16, 1, .3, 1), transform 350ms cubic-bezier(.16, 1, .3, 1), opacity 250ms ease;
+}
+.cm.new {
+  opacity: 0;
+  clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+  transform: translateX(-16px);
+}
+.cm.gone {
+  opacity: 0;
+  transform: translateX(-24px);
+}
+.reduce-motion .cm {
+  clip-path: polygon(0 0, 100% 0, calc(100% - 22px) 100%, 0 100%) !important;
+  transform: none !important;
+  transition: opacity 200ms ease !important;
+}
+.pf {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  vertical-align: -3px;
+  margin-right: 8px;
+  filter: brightness(1.35);
+}
+.role {
+  display: inline-block;
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  font-size: calc(20px * var(--fs));
+  letter-spacing: 1px;
+  line-height: 1;
+  padding: 3px 8px 2px;
+  background: var(--accent);
+  color: var(--ai);
+  margin-right: 8px;
+  vertical-align: 3px;
+  text-transform: uppercase;
+}
+.nm {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: calc(31px * var(--fs));
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-right: 8px;
+}
+.cm img.emote {
+  height: 1.22em;
+  vertical-align: -0.26em;
+  margin: 0 3px;
+}

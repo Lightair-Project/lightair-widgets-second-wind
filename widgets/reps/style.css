@@ -1,0 +1,159 @@
+@font-face{font-family:'Barlow';src:url(fonts/barlow-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow';src:url(fonts/barlow-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700i-latin.woff) format('woff');font-weight:700;font-style:italic;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-800-latin.woff) format('woff');font-weight:800;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-800i-latin.woff) format('woff');font-weight:800;font-style:italic;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Second Wind: graphite plates, electric lime accent, slanted cuts, Barlow Condensed italic & Barlow. */
+:root {
+  --accent: #C6FF1A;
+  --ai: #1C1E21;
+  --plate: rgba(28, 30, 33, 0.94);
+  --plate2: #2A2D31;
+  --ink: #F4F6F0;
+  --fs: 1;
+  --n1: #C6FF1A;
+  --n2: #5BC0EB;
+  --n3: #FFD23F;
+  --n4: #FF9FB2;
+  --n5: #B8A4FF;
+}
+.sw {
+  font-family: 'Barlow', system-ui, sans-serif;
+  color: var(--ink);
+}
+.sw-cond {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 800;
+}
+.sw-num {
+  font-variant-numeric: tabular-nums;
+}
+.sw-ic {
+  display: block;
+  flex: none;
+}
+.ell {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sw-cond.ell {
+  padding-right: 6px;
+}
+/* Ring transitions: 400ms ease-out idle updates, instant in reduce-motion */
+.sw-ring {
+  transition: stroke-dasharray 400ms ease-out, stroke-dashoffset 400ms ease-out, stroke 400ms ease-out;
+}
+.reduce-motion .sw-ring {
+  transition: none !important;
+}
+
+.stage {
+  width: 480px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+}
+.plate {
+  width: 480px;
+  height: 210px;
+  background: var(--plate);
+  color: var(--ink);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 28px) 100%, 0 100%);
+  padding: 14px 34px 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.ring-box {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  flex: none;
+}
+.ring-svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.ring-in {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 0.95;
+}
+.reps {
+  font-size: 76px;
+}
+.reps.three {
+  font-size: 58px;
+}
+.of {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  line-height: 1;
+}
+.ex {
+  font-size: calc(46px * var(--fs));
+  text-transform: uppercase;
+}
+.set-line {
+  font-size: calc(30px * var(--fs));
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.chips {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+.chip {
+  flex: 0 1 44px;
+  min-width: 24px;
+  height: 38px;
+  border: 3px solid #5a5f66;
+  border-radius: 4px;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  background: transparent;
+}
+.chip.cur {
+  border-color: var(--ink);
+}
+.chip.done {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ai);
+}

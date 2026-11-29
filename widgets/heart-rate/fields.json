@@ -1,0 +1,106 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "HEART RATE",
+  "group": "Heart rate"
+ },
+ "unit": {
+  "type": "text",
+  "label": "Unit",
+  "value": "BPM",
+  "group": "Heart rate"
+ },
+ "maxHr": {
+  "type": "number",
+  "label": "Max heart rate",
+  "value": 190,
+  "min": 120,
+  "max": 230,
+  "group": "Heart rate"
+ },
+ "zoneLabel": {
+  "type": "text",
+  "label": "Zone prefix",
+  "value": "ZONE",
+  "group": "Zones"
+ },
+ "z1Name": {
+  "type": "text",
+  "label": "Zone 1 name (<60%)",
+  "value": "EASY",
+  "group": "Zones"
+ },
+ "z2Name": {
+  "type": "text",
+  "label": "Zone 2 name (60–70%)",
+  "value": "BURN",
+  "group": "Zones"
+ },
+ "z3Name": {
+  "type": "text",
+  "label": "Zone 3 name (70–80%)",
+  "value": "TEMPO",
+  "group": "Zones"
+ },
+ "z4Name": {
+  "type": "text",
+  "label": "Zone 4 name (80–90%)",
+  "value": "HARD",
+  "group": "Zones"
+ },
+ "z5Name": {
+  "type": "text",
+  "label": "Zone 5 name (90%+)",
+  "value": "MAX",
+  "group": "Zones"
+ },
+ "avgLabel": {
+  "type": "text",
+  "label": "Average label",
+  "value": "AVG",
+  "group": "Zones"
+ },
+ "maxLabel": {
+  "type": "text",
+  "label": "Max label",
+  "value": "MAX",
+  "group": "Zones"
+ },
+ "resetStats": {
+  "type": "button",
+  "label": "Reset AVG / MAX",
+  "value": "",
+  "group": "Heart rate"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF1A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 85,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "RECENT",
+  "group": "Recent events"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Rows",
+  "value": 6,
+  "min": 1,
+  "max": 6,
+  "step": 1,
+  "group": "Recent events"
+ },
+ "kinds": {
+  "type": "dropdown",
+  "label": "Show",
+  "value": "all",
+  "options": {
+   "all": "Every kind",
+   "money": "Donations and cheers",
+   "subs": "Subs and gifts",
+   "follows": "Follows"
+  },
+  "group": "Recent events"
+ },
+ "followWord": {
+  "type": "text",
+  "label": "Follow label",
+  "value": "FOLLOW",
+  "group": "Labels"
+ },
+ "followDetail": {
+  "type": "text",
+  "label": "Follow detail",
+  "value": "new",
+  "group": "Labels"
+ },
+ "subWord": {
+  "type": "text",
+  "label": "Sub label",
+  "value": "SUB",
+  "group": "Labels"
+ },
+ "paidWord": {
+  "type": "text",
+  "label": "Donation label",
+  "value": "DONATION",
+  "group": "Labels"
+ },
+ "cheerWord": {
+  "type": "text",
+  "label": "Cheer label",
+  "value": "CHEER",
+  "group": "Labels"
+ },
+ "raidWord": {
+  "type": "text",
+  "label": "Raid label",
+  "value": "RAID",
+  "group": "Labels"
+ },
+ "redeemWord": {
+  "type": "text",
+  "label": "Redeem label",
+  "value": "REDEEM",
+  "group": "Labels"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "When empty",
+  "value": "Waiting for events",
+  "group": "Labels"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF1A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 85,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

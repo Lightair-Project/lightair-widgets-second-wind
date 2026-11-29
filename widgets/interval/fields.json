@@ -1,0 +1,128 @@
+{
+ "work": {
+  "type": "number",
+  "label": "Work (seconds)",
+  "value": 40,
+  "min": 5,
+  "max": 600,
+  "group": "Interval"
+ },
+ "rest": {
+  "type": "number",
+  "label": "Rest (seconds)",
+  "value": 20,
+  "min": 5,
+  "max": 600,
+  "group": "Interval"
+ },
+ "rounds": {
+  "type": "number",
+  "label": "Rounds",
+  "value": 8,
+  "min": 1,
+  "max": 12,
+  "group": "Interval"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "value": "",
+  "group": "Interval"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "value": "",
+  "group": "Interval"
+ },
+ "skip": {
+  "type": "button",
+  "label": "Skip phase",
+  "value": "",
+  "group": "Interval"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "value": "",
+  "group": "Interval"
+ },
+ "workLabel": {
+  "type": "text",
+  "label": "Work word",
+  "value": "WORK",
+  "group": "Labels"
+ },
+ "restLabel": {
+  "type": "text",
+  "label": "Rest word",
+  "value": "REST",
+  "group": "Labels"
+ },
+ "doneLabel": {
+  "type": "text",
+  "label": "Done word",
+  "value": "DONE",
+  "group": "Labels"
+ },
+ "leftLabel": {
+  "type": "text",
+  "label": "Under clock",
+  "value": "LEFT",
+  "group": "Labels"
+ },
+ "roundLabel": {
+  "type": "text",
+  "label": "Round word",
+  "value": "ROUND",
+  "group": "Labels"
+ },
+ "ofLabel": {
+  "type": "text",
+  "label": "Of word",
+  "value": "OF",
+  "group": "Labels"
+ },
+ "nextLabel": {
+  "type": "text",
+  "label": "Next prefix",
+  "value": "NEXT:",
+  "group": "Labels"
+ },
+ "finishLabel": {
+  "type": "text",
+  "label": "Finish word",
+  "value": "FINISH",
+  "group": "Labels"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF1A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 85,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

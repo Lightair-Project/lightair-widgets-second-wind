@@ -1,0 +1,86 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "WARM-UP ENDS IN",
+  "group": "Countdown"
+ },
+ "mode": {
+  "type": "dropdown",
+  "label": "Counts down",
+  "value": "length",
+  "options": {
+   "length": "For a length of time",
+   "until": "Until a time of day"
+  },
+  "group": "Countdown"
+ },
+ "minutes": {
+  "type": "number",
+  "label": "Minutes",
+  "value": 5,
+  "min": 1,
+  "max": 600,
+  "group": "Countdown"
+ },
+ "until": {
+  "type": "text",
+  "label": "Until (24-hour time, e.g. 20:00)",
+  "value": "20:00",
+  "group": "Countdown"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "When it ends",
+  "value": "TIME'S UP",
+  "group": "Countdown"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "value": "",
+  "group": "Countdown"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "value": "",
+  "group": "Countdown"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "value": "",
+  "group": "Countdown"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF1A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 85,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

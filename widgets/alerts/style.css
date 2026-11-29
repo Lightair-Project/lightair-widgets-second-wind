@@ -1,0 +1,187 @@
+@font-face{font-family:'Barlow';src:url(fonts/barlow-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow';src:url(fonts/barlow-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700i-latin.woff) format('woff');font-weight:700;font-style:italic;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-800-latin.woff) format('woff');font-weight:800;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-800i-latin.woff) format('woff');font-weight:800;font-style:italic;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Second Wind: graphite plates, electric lime accent, slanted cuts, Barlow Condensed italic & Barlow. */
+:root {
+  --accent: #C6FF1A;
+  --ai: #1C1E21;
+  --plate: rgba(28, 30, 33, 0.94);
+  --plate2: #2A2D31;
+  --ink: #F4F6F0;
+  --fs: 1;
+  --n1: #C6FF1A;
+  --n2: #5BC0EB;
+  --n3: #FFD23F;
+  --n4: #FF9FB2;
+  --n5: #B8A4FF;
+}
+.sw {
+  font-family: 'Barlow', system-ui, sans-serif;
+  color: var(--ink);
+}
+.sw-cond {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 800;
+}
+.sw-num {
+  font-variant-numeric: tabular-nums;
+}
+.sw-ic {
+  display: block;
+  flex: none;
+}
+.ell {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sw-cond.ell {
+  padding-right: 6px;
+}
+/* Ring transitions: 400ms ease-out idle updates, instant in reduce-motion */
+.sw-ring {
+  transition: stroke-dasharray 400ms ease-out, stroke-dashoffset 400ms ease-out, stroke 400ms ease-out;
+}
+.reduce-motion .sw-ring {
+  transition: none !important;
+}
+
+.stage {
+  width: 900px;
+  height: 280px;
+  padding: 30px 20px;
+}
+.card {
+  display: flex;
+  width: 860px;
+  height: 220px;
+  background: var(--plate);
+  color: var(--ink);
+  clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+  opacity: 0;
+  transform: translateX(-18px);
+}
+.card.on {
+  opacity: 1;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 30px) 100%, 0 100%);
+  transform: translateX(0);
+  transition: clip-path 350ms cubic-bezier(.16, 1, .3, 1), transform 350ms cubic-bezier(.16, 1, .3, 1), opacity 200ms ease-out;
+}
+.card.out {
+  opacity: 0;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 30px) 100%, 0 100%);
+  transform: translateX(-28px);
+  transition: transform 250ms ease-in, opacity 250ms ease-in;
+}
+.reduce-motion .card {
+  clip-path: polygon(0 0, 100% 0, calc(100% - 30px) 100%, 0 100%) !important;
+  transform: none !important;
+  transition: opacity 200ms ease !important;
+}
+.badge {
+  width: 220px;
+  flex: none;
+  background: var(--accent);
+  color: var(--ai);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.ring-box {
+  position: relative;
+  width: 132px;
+  height: 132px;
+}
+.ring-svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.ico {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.word {
+  font-size: 32px;
+  letter-spacing: 2px;
+  line-height: 1;
+  text-transform: uppercase;
+  padding: 0 12px;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.body {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 56px 14px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+}
+.who {
+  font-size: calc(64px * var(--fs));
+  line-height: 1;
+  text-transform: uppercase;
+  padding-right: 10px;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.who.tight {
+  font-size: calc(48px * var(--fs));
+}
+.head {
+  font-size: calc(34px * var(--fs));
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--accent);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.msg {
+  font-size: calc(28px * var(--fs));
+  font-weight: 500;
+  line-height: 1.25;
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.msg:empty {
+  display: none;
+}
+.msg img.emote {
+  height: 1.2em;
+  vertical-align: -0.22em;
+  margin: 0 2px;
+}

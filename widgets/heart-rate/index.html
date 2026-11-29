@@ -1,0 +1,26 @@
+<div class="sw stage">
+  <div class="plate">
+    <div class="sw-cond hdr">
+      <span id="heart"></span>
+      <span id="title">HEART RATE</span>
+    </div>
+    <div class="mid">
+      <div class="ring-box">
+        <svg class="ring-svg" width="176" height="176" viewBox="0 0 176 176" aria-hidden="true">
+          <circle cx="88" cy="88" r="76" fill="none" stroke="#2A2D31" stroke-width="16"/>
+          <circle id="arc" class="sw-ring" cx="88" cy="88" r="76" fill="none" stroke="#5BC0EB" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 478" transform="rotate(-90 88 88)"/>
+        </svg>
+        <div class="ring-in">
+          <div id="bpm" class="sw-cond sw-num bpm">--</div>
+          <div id="unit" class="unit">BPM</div>
+        </div>
+      </div>
+      <div class="info">
+        <div id="zoneNum" class="sw-cond znum">ZONE --</div>
+        <div id="zoneName" class="sw-cond zname">READY</div>
+        <div id="stats" class="stats">AVG --<br>MAX --</div>
+      </div>
+    </div>
+    <div id="zones" class="zones"></div>
+  </div>
+</div>

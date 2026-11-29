@@ -1,0 +1,98 @@
+{
+ "exercise": {
+  "type": "text",
+  "label": "Exercise",
+  "value": "Goblet squat",
+  "group": "Counter"
+ },
+ "target": {
+  "type": "number",
+  "label": "Reps per set",
+  "value": 15,
+  "min": 1,
+  "max": 999,
+  "group": "Counter"
+ },
+ "sets": {
+  "type": "number",
+  "label": "Total sets",
+  "value": 4,
+  "min": 1,
+  "max": 8,
+  "group": "Counter"
+ },
+ "step": {
+  "type": "number",
+  "label": "Reps per press",
+  "value": 1,
+  "min": 1,
+  "max": 25,
+  "group": "Counter"
+ },
+ "ofLabel": {
+  "type": "text",
+  "label": "Target prefix",
+  "value": "OF",
+  "group": "Labels"
+ },
+ "setLabel": {
+  "type": "text",
+  "label": "Set word",
+  "value": "SET",
+  "group": "Labels"
+ },
+ "increment": {
+  "type": "button",
+  "label": "+ Rep",
+  "value": "",
+  "group": "Counter"
+ },
+ "decrement": {
+  "type": "button",
+  "label": "− Rep",
+  "value": "",
+  "group": "Counter"
+ },
+ "nextSet": {
+  "type": "button",
+  "label": "Next set",
+  "value": "",
+  "group": "Counter"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "value": "",
+  "group": "Counter"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF1A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 85,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
